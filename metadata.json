@@ -1,0 +1,6 @@
+{
+  "name": "Shikha Makeover",
+  "description": "Makeup salon in Banmankhi, Bihar offering bridal, HD, party, engagement, haldi, mehndi, natural makeup, hairstyling, and saree draping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
